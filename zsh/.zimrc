@@ -1,0 +1,8 @@
+# Plugins de zsh (Zim). Si cambias esta lista, abre una terminal nueva:
+# Zim instala/borra los plugins solo.
+
+zmodule zimfw/environment
+zmodule zimfw/git-info
+zmodule zimfw/input
+zmodule zsh-users/zsh-syntax-highlighting
+zmodule zsh-users/zsh-autosuggestions

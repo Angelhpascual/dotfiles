@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+# Nunca subir secretos:
+.secrets
+hosts.yml
+*.pem
+*.key
+id_*

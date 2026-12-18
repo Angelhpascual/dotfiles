@@ -1,0 +1,6 @@
+# Más margen para comandos lentos
+command_timeout = 2000
+
+[python]
+# `python` apunta a Python 2.7 (lento); usa python3
+python_binary = ["python3", "python"]
