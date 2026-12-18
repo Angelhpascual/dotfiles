@@ -40,6 +40,8 @@ cask "appcleaner"
 # Chromium based browser
 cask "arc"
 # Virtual Audio Driver
+# Gestor de contraseñas
+cask "bitwarden"
 cask "blackhole-2ch"
 # Voice and text chat software
 cask "discord"
